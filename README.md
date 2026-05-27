@@ -1,5 +1,8 @@
 # NHS CCT Calculator
 
+## PLEASE NOTE THIS REPO IS NOT BEING UPDATED. For the latest changes see https://github.com/john12321/cct-calculator-app .
+
+
 A client-side calculator for working out **Certificate of Completion of Training (CCT)** dates for NHS specialist training programmes. Built for Resident Doctors and NHS admin support staff who need to understand how in-programme changes (LTFT, OOP, parental leave, etc.) affect a trainee's CCT date.
 
 > **Live site:** [cct-calculator.com](https://cct-calculator.com/)
